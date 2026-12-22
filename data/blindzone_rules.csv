@@ -1,0 +1,6 @@
+rule_id,topology,pulse_count_band,ringing_behaviour,guidance
+BZ1,closed_structure,high (>=15),long,"Closed-structure transducers combined with a high pulse count are expected to have a wider blind zone. If the application needs short minimum range, consider reducing pulse count or switching to an open-structure transducer."
+BZ2,open_structure,low (<8),short,"Open-structure transducer with a low pulse count should already give a small blind zone; if the blind zone is still larger than expected, check damping components and drive voltage rather than pulse count."
+BZ3,closed_structure,low (<8),moderate,Lowering pulse count on a closed-structure transducer reduces blind zone but also reduces transmitted energy and maximum range -- verify the application's maximum range requirement is still met after this change.
+BZ4,open_structure,high (>=15),moderate,High pulse count on an open-structure transducer increases range but will extend ringing; add or increase electrical/mechanical damping if the blind zone exceeds the application's minimum detection distance requirement.
+BZ5,unknown,any,long,"Ringing behaviour is reported as long regardless of topology -- inspect damping configuration and confirm the transducer is not mechanically damaged, since abnormal ringing is also a symptom of a degraded transducer."

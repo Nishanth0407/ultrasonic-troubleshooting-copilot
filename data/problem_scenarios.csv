@@ -1,0 +1,9 @@
+scenario_id,description,expected_category,temperature_c,echo_time_s,target_medium
+SC01,My ultrasonic sensor is giving inconsistent distance readings when the temperature increases. Sometimes the measured distance is incorrect.,Temperature-related errors,45,0.0112,air
+SC02,"The sensor detects almost nothing when the target is a foam-covered box at 2 metres, even though a hard box at the same distance is detected fine.",Echo detection problems,25,,foam
+SC03,"We increased the number of transmit pulses to extend range, and now the sensor cannot reliably detect anything closer than 40 cm.",Blind-zone problems,25,,
+SC04,No echo is returned at all since we swapped to a new transducer model on the same board.,Transducer-related problems,25,,
+SC05,Readings are noisy and occasionally show false detections whenever the nearby motor driver turns on.,Noise and interference,25,,
+SC06,Distant targets beyond 2.5 metres are never detected even though the datasheet specifies a 4 metre range; nearby targets detect normally.,Gain and threshold configuration,25,,
+SC07,"On first bring-up with the evaluation module, the device returns no valid measurements at all and registers appear to be at reset defaults.",Hardware configuration,25,,
+SC08,"Measured distance to a hard flat wall is consistently about 3 cm shorter than the taped reference distance, across all distances we tested.",Measurement accuracy,25,,

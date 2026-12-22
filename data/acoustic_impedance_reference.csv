@@ -1,0 +1,13 @@
+material,acoustic_impedance_rayl
+Air (20C),415
+Water,1480000
+Human tissue (soft),1540000
+Wood,2900000
+Plastic (PVC),3300000
+Rubber / foam (soft),100000
+Glass,13100000
+Steel,45000000
+Aluminum,17000000
+Concrete,8000000
+Cardboard,150000
+Fabric / cloth,60000
