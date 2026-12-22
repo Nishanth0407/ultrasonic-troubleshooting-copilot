@@ -1,0 +1,21 @@
+# Core dashboard dependencies
+numpy
+pandas
+matplotlib
+scipy
+gdown
+scikit-learn
+faiss-cpu
+requests
+huggingface_hub
+openpyxl
+streamlit>=1.35
+gradio>=5,<7
+
+# Required for AI diagnosis (Qwen model server) -- GPU-specific install
+# torch must match your CUDA version; see https://pytorch.org/get-started/locally/
+# llama-cpp-python needs a CUDA-enabled build; a plain `pip install llama-cpp-python`
+# will NOT have GPU offload support -- see this project's notebook Section 4.2
+# for the exact CMAKE_ARGS/pip command used to build the CUDA-enabled wheel.
+torch
+llama-cpp-python
